@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Sunset Apex — Vòng Đua Hoàng Hôn</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+  html, body { margin: 0; padding: 0; background: #191410; }
+  body { font-family: Verdana, Geneva, sans-serif; }
+  #wrap { max-width: 1280px; margin: 0 auto; }
+  canvas { display: block; width: 100%; height: auto; background: #4a8c3f; }
+  #hint { color: #d8c9a8; text-align: center; font-size: 13px; margin: 8px 0 0 0; }
+</style>
+</head>
+<body>
+<div id="wrap"><canvas id="game" width="1280" height="480"></canvas></div>
+<p id="hint">Sunset Apex — Arrow keys / WASD to drive, SPACE to drift, ENTER to start, R to race again, P to pause, M to mute.</p>
+<script src="src/track.js"></script>
+<script src="src/physics.js"></script>
+<script src="src/ai.js"></script>
+<script src="src/render.js"></script>
+<script src="src/audio.js"></script>
+<script src="src/main.js"></script>
+</body>
+</html>
